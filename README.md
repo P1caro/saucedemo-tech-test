@@ -10,9 +10,6 @@ npx playwright show-report
 ```
 
 ## Test result
-
-All steps passed:
+Proof :
 ![Test steps](test.png)
-
-Checkout page at the end of the test:
 ![Checkout page](test2.png)
