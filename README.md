@@ -10,6 +10,5 @@ npx playwright show-report
 ```
 
 ## Test result
-Proof :
 ![Test steps](test.png)
 ![Checkout page](test2.png)
